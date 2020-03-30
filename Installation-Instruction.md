@@ -1,6 +1,7 @@
 # Installation
-Do not forget to install ffmpeg and to add it to your PATH (especially on Windows) 
+Do not forget to install ffmpeg and to add it to your PATH (especially on Windows).
 
+The pip repository version of scdl is outdated you will have to install it directly from the github repo : 
 ```
 pip3 install git+https://github.com/flyingrub/scdl
 ```
