@@ -1,4 +1,5 @@
 # Installation
+Do not forget to install ffmpeg and to add it to your PATH (especially on Windows) 
 
 ```
 pip3 install git+https://github.com/flyingrub/scdl
