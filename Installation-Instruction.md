@@ -19,8 +19,6 @@ layman -fa glicOne
 sudo emerge -av net-misc/scdl
 ```
 
-(Optional) Setup your path and your auth_token in `$HOME/.config/scdl/scdl.cfg`
-
 ### Authentication
 > Soundcloud has banned all our client_id so we cannot use authentication for now.
 
