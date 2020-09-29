@@ -6,14 +6,14 @@ The pip repository version of scdl is outdated you will have to install it direc
 pip3 install git+https://github.com/flyingrub/scdl
 ```
 
-## Using OS Specific package manager
-### Arch Linux
+### Using OS Specific package manager
+#### Arch Linux
 
 ```
 yay -S soundcloud-dl-git
 ```
 
-### Gentoo
+#### Gentoo
 
 ```
 layman -fa glicOne
