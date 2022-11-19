@@ -44,4 +44,4 @@ sudo emerge -av net-misc/scdl
 ### Config file locations
 * Windows: `C:\Users\username\.config\scdl\scdl.cfg`
 * Mac/Linux: `~/.config/scdl/scdl.cfg`
-* If `XDG_CONFIG_HOME` is set: `$XDG_CONFIG_HOME/.config/scdl/scdl.cfg`
+* If `XDG_CONFIG_HOME` is set: `$XDG_CONFIG_HOME/scdl/scdl.cfg`
