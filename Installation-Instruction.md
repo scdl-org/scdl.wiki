@@ -45,7 +45,7 @@ sudo emerge -av net-misc/scdl
 
 ### Authentication
 
-* Find your OAuth token by visiting SoundCloud after logging in and watching any of the browsers requests to the SoundCloud API, the token will be under the `Authorization` header of any of these requests
+* Find your OAuth token by visiting SoundCloud after logging in and opening developer console (press F12) and going to the Storage tab. Then under cookies > soundcloud.com you can find the entry called oauth_token
 * Place OAuth token in the [config file](https://github.com/flyingrub/scdl/wiki/Installation-Instruction/#config-file-locations)
 * You need to have this set to be able to use the `me` option
 * If you have a GO+ account it will allow you to download songs in 256 kbps AAC quality, and songs which are only available with GO+
