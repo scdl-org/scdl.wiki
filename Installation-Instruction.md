@@ -1,11 +1,6 @@
 # Installation
-Do not forget to install ffmpeg and to add it to your PATH.
 ## Dependencies
-### Installing ffmpeg on MacOS
-```bash
-brew install ffmpeg
-```
-Source: https://formulae.brew.sh/formula/ffmpeg
+Do not forget to install ffmpeg and to add it to your PATH.
 
 ## SCDL
 There are various methods for installing scdl. It is recommended to use `pipx`:
