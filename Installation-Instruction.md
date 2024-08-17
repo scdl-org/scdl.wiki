@@ -9,6 +9,10 @@ There are various methods for installing scdl. It is recommended to use `pipx`:
 brew install ffmpeg pipx
 pipx install scdl
 ```
+Update:
+```bash
+pipx upgrade scdl
+```
 
 #### Install with PIP
 ```
