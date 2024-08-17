@@ -8,7 +8,12 @@ brew install ffmpeg
 Source: https://formulae.brew.sh/formula/ffmpeg
 
 ## SCDL
-There are various methods for installing scdl:
+There are various methods for installing scdl. It is recommended to use `pipx`:
+#### Install with `pipx`
+```bash
+brew install ffmpeg pipx
+pipx install scdl
+```
 
 #### Install with PIP
 ```
