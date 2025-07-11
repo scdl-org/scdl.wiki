@@ -55,7 +55,14 @@ sudo emerge -av net-misc/scdl
 * You need to have this set to download original files (which may be lossless) if they are available
 * If you have a GO+ account it will allow you to download some songs in 256 kbps AAC quality, and songs which are only available with GO+
 
+
 ### Config file locations
 * Windows: `C:\Users\username\.config\scdl\scdl.cfg`
 * Mac/Linux: `~/.config/scdl/scdl.cfg`
 * If `XDG_CONFIG_HOME` is set: `$XDG_CONFIG_HOME/scdl/scdl.cfg`
+
+#### Your `scdl.cfg` should look at least like this:
+```scdl.cfg
+[DEFAULT]
+oauth_token=XXXXXXXXXXX
+```
